@@ -1,7 +1,7 @@
 #!/bin/bash
 
 REPO_DIR="$HOME/repos/dotfiles"
-REPO_URL="https://github.com/lfendy-llm/dotfiles.git"
+REPO_URL="https://github.com/lfendy-vim/dotfiles.git"
 
 # If we're not already in ~/repos/dotfiles, clone the repo
 if [ "$(cd "$(dirname "$0")" && pwd)" != "$REPO_DIR" ]; then
